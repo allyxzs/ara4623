@@ -1,0 +1,10 @@
+name: ara4623
+version: 0.1.0
+authors:
+  - allyxzs
+description: "3D Printing Guide — Interactive 3d printing guide with educational guidance, myths and truths and FAQs (ARA 4623, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4623:
+    main: src/main.cr
